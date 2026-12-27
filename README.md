@@ -1,5 +1,5 @@
 
-We have created our Final project of Computer Networks-3rd semester subject of our Bscs
+We have created our Final project of Computer Networks course.
 We choose a project that looks different from the class and the same projects line, so we hit an idea of creating a Grand Prix Network which is related to Formula 1 (F1)
 Formula 1 needs a strong communication between their different departments. We have created a strong network so they can communicate timely and efficiently.
 Departments and modules such as Garage, broadcast room, camera's control room etc...

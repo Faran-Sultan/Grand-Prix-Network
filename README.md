@@ -8,7 +8,5 @@ Each department contains its own topology such as Star or Mesh (preferred) and u
 Contributors:
 - Faran Ahmed sultan
 - M.Ahmad Mustafa
-
-Colleagues:
-1) Saboor ul Haq
-2) Abdur Rehman
+- Saboor ul Haq
+- Abdur Rehman

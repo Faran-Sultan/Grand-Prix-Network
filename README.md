@@ -9,4 +9,4 @@ Contributors:
 - Faran Ahmed sultan
 - M.Ahmad Mustafa
 - Saboor ul Haq
-- Abdur Rehman
+- Abdul Rehman
